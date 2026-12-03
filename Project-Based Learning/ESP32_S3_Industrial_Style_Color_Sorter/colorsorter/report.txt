@@ -1,0 +1,3 @@
+Plotted to 'C:\Users\ZephyrD3X\Desktop\Code-Cache\embedded\esp32-s3-projects\esp32-s3_colorsorter.pdf'.
+
+Info: Done.
